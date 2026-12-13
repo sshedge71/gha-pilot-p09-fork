@@ -19,5 +19,5 @@ jobs:
     steps:
       - name: Declare the inert fixture without executing it
         if: ${{ false }}
-        uses: sshedge71/test-allowlist-action-src2-1796737202@53f5af6f6e08df1a220ce01c2c54685b3c083b75 # P09 unapproved fixture
+        uses: sshedge71/test-allowlist-action-src2-1796737202@dae4beca83e030cb438e4a947005b796e5de909c # v3.0.0
       - run: echo "Dependabot action probe started"
